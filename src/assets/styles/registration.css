@@ -1,0 +1,132 @@
+body {
+  background: linear-gradient(135deg, #020617, #020b1f, #020617);
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+}
+
+.register-page {
+  padding-bottom: 30px;
+  min-height: 100vh;
+}
+
+.navbar {
+  padding: 5px !important;
+}
+
+.login-btn-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-btn-div p {
+  margin-bottom: 0;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.logo-div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header {
+  background: #0a1121;
+  width: 100%;
+}
+
+.logo-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 18px;
+  color: #fff;
+  font-weight: 700;
+  margin-left: 10px;
+}
+
+.login-form-div {
+  max-width: 400px;
+  background: #111a2c;
+  padding: 20px;
+  border-radius: 5px;
+  width: 100%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.registration-text {
+  font-size: 24px;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 16px;
+  text-align: start;
+}
+
+.fa-arrow-right {
+  margin-left: 5px;
+}
+
+.input-group-div {
+  position: relative;
+}
+
+.login-form-div label {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.input-group-div .input-icon {
+  position: absolute;
+  top: 9px;
+  left: 8px;
+}
+
+.input-group-div input {
+  padding-left: 32px;
+}
+
+.link-text {
+  color: #135bec;
+}
+
+.terms-text {
+  font-size: 14px;
+  margin-bottom: 0;
+  color: #94a3b8;
+  margin-left: 8px;
+}
+
+.password-div .input-group-div .input-group-text {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #cbd5e1;
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+
+
+.input-group-div .input-group-text {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #cbd5e1;
+  background: transparent;
+  padding: 0;
+  border: none;
+}

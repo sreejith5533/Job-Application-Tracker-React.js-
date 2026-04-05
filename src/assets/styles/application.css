@@ -1,0 +1,152 @@
+.main-content-app {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--bg-color);
+}
+
+.input-wrapper input {
+  max-width: 400px;
+}
+
+.input-wrapper {
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.tabs-group {
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.tabs-group .tab {
+  background: #1a2633;
+}
+
+.tabs-group button {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #334d66;
+  color: #0e1317;
+}
+
+.tabs-group button:active {
+  font-weight: 600;
+}
+
+.company-table tr th {
+  padding: 10px;
+  border: 1px solid #334d66;
+  text-align: center;
+}
+
+.tbody tr td {
+  padding: 10px;
+  border: 1px solid #334d66;
+  text-align: center;
+}
+
+.view-btn {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #334d66;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  background: #334d66;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btns-div {
+  gap: 5px;
+  justify-content: space-between;
+}
+
+.status-badge.applied {
+  background: var(--status-applied);
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(80, 140, 255, 0.35);
+}
+
+.status-badge.interviewing {
+  background: var(--status-interview);
+  color: #f9f5ec;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(139, 107, 46, 0.4);
+}
+
+.status-badge.offer {
+  background: var(--status-offer);
+  color: #e6fffa;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(31, 111, 92, 0.4);
+}
+
+.status-badge.rejected {
+  background: var(--status-rejected);
+  color: #e6fffa;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(31, 111, 92, 0.4);
+}
+
+
+.card{
+  background: transparent !important;
+}
+
+
+
+@media (min-width:320px) and (max-width:767px) {
+  .main-content-app {
+    margin-left: 0px;
+  }
+  
+
+  .source-column{
+    margin-top: 20px;
+    padding: 0;
+  }
+
+  .application-heading{
+    margin-bottom: 15px;
+  }
+}

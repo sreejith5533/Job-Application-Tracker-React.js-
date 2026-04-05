@@ -1,0 +1,32 @@
+.main-content-div {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--bg-color);
+}
+
+.application-heading {
+  color: var(--heading-color);
+  margin-bottom: 0;
+}
+
+
+
+.btn-div {
+  display: flex;
+  gap: 5px;
+}
+
+
+.textarea{
+  padding: 0 12px;
+}
+
+
+.buttons-div{
+  display: flex;
+  width: 100%;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-left: 12px;
+}

@@ -1,0 +1,135 @@
+.job-details-main{
+  background: var(--bg-color);
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.details-div {
+  color: var(--heading-color);
+}
+
+.applied-date {
+  color: #91adc9;
+}
+
+#open-link {
+  margin-right: 10px;
+}
+
+.nav-tabs {
+  display: flex !important;
+  flex-direction: row;
+  padding-bottom: 10px;
+}
+
+.info {
+  color: #91adc9;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.delete-text {
+  margin-left: 5px;
+}
+
+.edit-text {
+  margin-left: 5px;
+}
+
+.no-hiring-manager,
+.no-email,
+.no-cover-letter,
+.no-resume {
+  color: var(--danger) !important;
+  font-weight: 600 !important;
+}
+
+.resume-text {
+  margin-left: 15px;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 25px;
+}
+
+.timeline-content {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.dot {
+  position: absolute;
+  left: 8px;
+  top: 5px;
+  width: 18px !important;
+  height: 18px !important;
+  border-radius: 50%;
+}
+
+.dot.status-applied {
+  background: #00ff9c;
+}
+.dot.status-interview {
+  background: #00c3ff;
+}
+.dot.status-offer {
+  background: gold;
+}
+.dot.status-rejected {
+  background: red;
+}
+
+
+
+.no-resume-text{
+  color: var(--danger) !important;
+  margin-left: 10px;
+  font-weight: 500 !important;
+}
+
+
+
+.no-cover-text{
+  color: var(--danger) !important;
+  margin-left: 10px;
+  font-weight: 500 !important;
+}
+
+
+
+
+
+.contact-heading , .attachments-heading , .application-heading{
+  color: var(--heading-color);
+  font-weight: 500;
+}
+
+
+.company-name ,.role , .status{
+  color: var(--heading-color);
+  font-weight: 500;
+}
+
+
+
+.note-text{
+  color: var(--heading-color);
+}
+
+
+.statusClass{
+  color: var(--heading-color);
+  font-weight: 500;
+}
+
+
+
+
+
+

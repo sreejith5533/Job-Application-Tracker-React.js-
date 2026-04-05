@@ -1,0 +1,79 @@
+:root {
+  --bg-color: #121a21;
+  --card-bg: #1a2633;
+  --hover-bg: #1c2730;
+  --border-color: #334d66;
+
+  --heading-color: #ffffff;
+  --text-color: #91adc9;
+  --muted-text: #6c7a89;
+
+  --primary-blue: #007bff;
+
+  --status-applied: #334d66;
+  --status-interview: #8b6b2e;
+  --status-offer: #1f6f5c;
+  --status-rejected: #b62b2b;
+
+  --danger: red;
+}
+
+.sidebar {
+  background-color: var(--bg-color);
+  padding: 20px;
+  width: 250px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  z-index: 1;
+  transition: all 0.3s ease-in-out;
+}
+
+.logo-image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 18px;
+  color: var(--heading-color) !important;
+  font-weight: 700;
+  margin-left: 10px;
+  justify-content: center;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px !important;
+}
+
+.list-item {
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.list-item i {
+  color: var(--text-color);
+  margin-right: 10px;
+}
+
+li:hover {
+  background: var(--hover-bg);
+}
+
+
+a {
+  text-decoration: none !important;
+  color: var(--text-color) !important;
+  font-weight: 400;
+}
+
+@media (min-width:320px) and (max-width:767px) {
+  .sidebar{
+    transform: translateX(-100%);
+  }
+}

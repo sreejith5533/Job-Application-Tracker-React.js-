@@ -1,0 +1,28 @@
+.empty-wrapper {
+  height: 400px; /* or 100% */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-icon {
+  font-size: 60px;
+  color: #91adc9;
+  margin-bottom: 20px;
+}
+.application-details-card h2 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #334d66;
+  margin-bottom: 8px;
+}
+
+.application-details-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 50px 30px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}

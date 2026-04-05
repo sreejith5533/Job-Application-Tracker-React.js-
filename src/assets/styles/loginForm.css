@@ -1,0 +1,98 @@
+
+
+.form-container {
+  min-height: calc(100vh - 70px); /* header height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+.main-div{
+  background: var(#1e293b) !important;
+}
+
+.login-form-div{
+  max-width: 400px;
+  width: 100%;
+  background: #1e293b;
+  padding: 35px;
+  border-radius: 8px;
+}
+
+.remember-checkbox{
+  margin-right: 5px;
+  width: 15px;
+  height: 15px;
+}
+
+.form-label {
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+
+.small-text {
+  color: #94a3b8;
+
+}
+
+
+
+.input-group-div {
+  position: relative;
+}
+
+.input-group-div input {
+  padding-left: 35px;
+}
+
+.input-group-div .ab-icon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.input-group-div .eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #6b6b6b;
+}
+
+
+.remember-div p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-left: 10px !important;
+  
+}
+
+.dont-acc {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+
+.main-div{
+  margin-left: 0 !important;
+}
+
+
+.login-heading{
+  margin-bottom: 10px;
+}
+
+.login-heading h3{
+  margin-bottom: 0 !important;
+}
+
+
+.register-text{
+  color: blue !important;
+  font-size: 14px;
+  margin-left: 10px;
+}

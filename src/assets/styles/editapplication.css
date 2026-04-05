@@ -1,0 +1,79 @@
+.main-content-div {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--bg-color);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  background-color: #fff !important;
+  color: #1a2633 !important;
+  outline: none;
+  box-shadow: none !important;
+  border-color: #1a2633;
+}
+
+
+
+
+
+
+.form-group textarea {
+  min-height: 80px;
+  padding-left: 10px;
+  padding-top: 5px;
+  color: #1a2633;
+  background: #fff;
+}
+
+.form-data {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #1a2633;
+  border-radius: 4px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+}
+
+.link-group,
+.text-group {
+  padding: 0 12px;
+}
+
+.form-heading {
+  font-size: 22px;
+}
+
+#cancel-btn {
+  margin-left: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: inherit;
+}
+
+.add-cancel-div {
+  width: 100%;
+  padding-left: 12px;
+}
+
+
+
+
+@media (min-width:320px) and (max-width:920px) {
+  .edit-application-page{
+    margin-left: 0 !important;
+  }
+  
+
+  .img-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+}
