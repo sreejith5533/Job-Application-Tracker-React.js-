@@ -65,7 +65,7 @@ function CalenderHead({ currentMonth, setCurrentMonth, currentyear }) {
       </div>
       <hr className="hr-line" />
       <div className="row">
-        <div className="col-12 parent">
+        <div className="col-12 col-lg-6 parent">
           <div className="box">
             <button onClick={currentMonthBtn} className="today" id="today-btn">
               Today
@@ -88,7 +88,7 @@ function CalenderHead({ currentMonth, setCurrentMonth, currentyear }) {
             </p>
           </div>
         </div>
-        <div className="col-12">
+        <div className="col-12 col-lg-6">
           <div className="sketch-div">
             <div className="sketch-item" data-type="interview">
               <div className="interview-dot"></div>
